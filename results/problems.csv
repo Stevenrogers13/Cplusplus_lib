@@ -1,0 +1,10 @@
+problem_id,problem,equation,ref_root,a,b,x0,has_g,note
+1,"cos(x) - x","cos(x) - x",0.73908513321516067,0,1,0.5,1,"classic: unique root (Dottie number), smooth, g = cos x converges"
+2,"x*exp(x) - 1","x*exp(x) - 1",0.56714329040978384,0,1,1,1,"omega constant W(1); g = exp(-x) converges slowly (|g'| = 0.57)"
+3,"exp(x) - 3x","exp(x) - 3x",0.61906128673594507,0,1,0.5,1,"two roots (0.619 and 1.512); the benchmark targets the smaller one"
+4,"sin(x) - x/2","sin(x) - x/2",1.8954942670339809,1.5,2.5,2,1,"roots at 0 and +-1.8955; g = 2 sin x oscillates into the root"
+5,"tan(x) - x","tan(x) - x",4.4934094579090642,4.2,4.6,4.4,1,"root 4.4934 sits next to a pole at 3pi/2 = 4.712: hard for open methods"
+6,"cosh(x)*cos(x) + 1","cosh(x)*cos(x) + 1",1.8751040687119611,1.5,2.5,2,1,"clamped-free beam frequency equation, first root 1.8751"
+7,"(x-1)^3 * exp(x)","(x-1)^3 * exp(x)",1,0,2.5,2,0,"root of multiplicity 3: Newton/secant/Steffensen drop to linear convergence"
+8,"atan(x)","atan(x)",0,-2,3,1.5,0,"Newton from |x0| > 1.39 diverges; bracketing methods are unaffected"
+9,"x - 0.9 sin(x) - 0.5","x - 0.9 sin(x) - 0.5",1.3844127202021626,0,3.14159,0.5,1,"Kepler's equation, eccentricity 0.9, mean anomaly 0.5; g converges slowly"
